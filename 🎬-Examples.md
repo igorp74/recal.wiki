@@ -19,7 +19,7 @@ Showing first 6 months of the current year in 4 columns format
 Showing the whole current year in 5 columns format and without events, only calendar.
 <img alt="Screenshot_20251214_175347" src="https://github.com/user-attachments/assets/b33645f3-1d80-477a-be91-f2072e41c7fb" />
 
-### Custom calendar
+### Only events
 Showing only list of the events for the whole current year
 <img alt="Screenshot_20251214_175407" src="https://github.com/user-attachments/assets/4d37e046-45b6-4c5d-8166-e4e54c6e7c65" />
 
