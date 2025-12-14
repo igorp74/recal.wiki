@@ -1,4 +1,3 @@
-
 `Usage: ecal [OPTIONS]`
 
 |Short|Long|Description|
@@ -16,8 +15,6 @@
 |  `-h`   |  `--help`            | Display this help message
 
 ## Event format
-
-# Usage
 
 `Format: DateRule ;[type, [fg_color], [bg_color]]  Description`  
 `Colors: black, red, green, yellow, blue, magenta, cyan, white`  
