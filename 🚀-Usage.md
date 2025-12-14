@@ -1,3 +1,4 @@
+## Usage
 `Usage: ecal [OPTIONS]`
 
 |Short|Long|Description|
