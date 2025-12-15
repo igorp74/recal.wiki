@@ -6,7 +6,7 @@
 > 
 > ```bash
 > git clone https://github.com/igorp74/recal.git
-> cd eCal
+> cd recal
 > ```
    
 ### 2. ⚙️ Build the application
